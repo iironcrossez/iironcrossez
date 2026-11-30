@@ -1,4 +1,4 @@
-<img width="1024" height="768" alt="image" src="content://media/external/downloads/1000027910" />
+<img width="1024" height="768" alt="image" src="https://media.discordapp.net/attachments/1506347329823838412/1577069050339664054/IMG_20261130_160846.png?ex=6b0f3782&is=6b0de602&hm=6b3dcfdeb37712dc59bcd4b2c7d2ef2ae6a4b78815d158d3c13c15c7a5c242b2&format=webp&quality=lossless" />
 <p align="center">${\textsf{\color{#C42304}  Germany / Ger / Puppy / Pup }}$
 <p align="center">${\textsf{\color{#C47704}  @STARS697777 My Italy and the LOML<3 @pennywisefansdni my parent! }}$
     <p align="center">${\textsf{\color{#C47704} GerIta is literally canon }}$

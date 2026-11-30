@@ -1,4 +1,14 @@
-## Hi there 👋
+<img width="1024" height="768" alt="image" src="https://i.pinimg.com/736x/da/14/a4/da14a4ae49e51b26107ff1e7db633f81.jpg" />
+<p align="center">${\textsf{\color{#C42304}  Germany / Ger / Puppy / Pup }}$
+<p align="center">${\textsf{\color{#C47704}  @STARS697777 My Italy and the LOML<3 @pennywisefansdni my parent! }}$
+    <p align="center">${\textsf{\color{#C47704} GerIta is literally canon }}$
+      
+<p align="center">${\textsf{\color{#C47704}  Pupmasc rn , he / pup / pups  }}$
+<p align="center">${\textsf{\color{#C49E04}  Germany fictive / irl + America kinnie, }}$
+<p align="center">${\textsf{\color{#64C404}  Constantly iwcuf. i do block easily. 
+<p align="center">${\textsf{\color{#C40497} Please do not start drama with me or include me in drama }}$
+<p align="center">${\textsf{\color{#C4045A} NAZIS, MARXISTS, COMMUNISTS DNI . }}$
+
 
 <!--
 **iironcrossez/iironcrossez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

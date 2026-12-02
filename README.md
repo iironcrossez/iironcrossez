@@ -9,4 +9,4 @@
 <p align="center">${\textsf{\color{#DC143C} Please do not start drama with me or include me in drama }}$
 <p align="center">${\textsf{\color{#6B8E23} NAZIS, MARXISTS, COMMUNISTS DNI . }}$
 <p align="center">${\textsf{\color{#DC143C} Very Proud Bonapartist }}$
-<p align="center">${\textsf{\color{#6B8E23} Merry Christmas, Happy Hanukkah, Happy Kwanzaa, Happy Yule, or whatever it is you celebrate💖 }}$
+<p align="center">${\textsf{\color{#6B8E23} i believe i sudder from schizoid personality disorder and hypersomnia}}$

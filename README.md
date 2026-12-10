@@ -2,7 +2,7 @@
 <p align="center">${\textsf{\color{#DC143C}  Caesar / Achilles / Puppy / Pup }}$
 
 
-<p align="center">${\textsf{\color{#6B8E23}  @STARS697777 My Italy and the LOML<3 ily Juna & Jack }}$
+<p align="center">${\textsf{\color{#6B8E23}  @STARS697777 My Italy and the LOML<3 ily Juna n Jack }}$
     <p align="center">${\textsf{\color{#DC143C} GerIta is literally canon }}$
       
 <p align="center">${\textsf{\color{#6B8E23}    he / pup / pups  }}$
